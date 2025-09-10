@@ -28,12 +28,7 @@ export default function NewsLetter() {
 
       <div className="relative z-10 min-h-screen flex items-center justify-center px-8">
         <div className="max-w-2xl w-full text-center space-y-8">
-          <button
-  className="px-6 py-2 rounded-md text-white font-semibold"
-  style={{ backgroundColor: "hsl(35, 85%, 50%)" }}
->
-  Subscribe
-</button>
+
 
         </div>
       </div>
